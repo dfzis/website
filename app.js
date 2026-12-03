@@ -28,7 +28,7 @@
 
     // Sponsor. code shows "Use code …" and a copy button on the Geobox screen (null hides them).
     const GEOBOX = {
-        href: 'https://geobox.ai/',
+        href: 'https://geobox.ai/mewzah',
         code: 'mewzah',
         regions: ['new-york', 'chicago', 'atlanta', 'texas', 'california', 'phoenix', 'seattle', 'mexico', 'london', 'stockholm', 'brazil', 'sydney'],
         modes: ['Resurgence Quads', 'Resurgence Duos', 'Battle Royale Quads', 'Resurgence Casuals', 'Black Ops Royale'],
